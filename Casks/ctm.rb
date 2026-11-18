@@ -1,9 +1,9 @@
 cask "ctm" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.21.0"
-  sha256 arm:   "9dd552f7ac537e424b4da1824f61588c71118cc2341e1772febdd2a175ad501b",
-         intel: "b01d1d9cf6a710aa69c25a40b7cce2eafb0e84b483cc092e993dea0c4cfc9ada"
+  version "0.22.0"
+  sha256 arm:   "03e80a64d0b4bded37b8a51fbeda5f9163ffcdae00800e5b741403ff745e2915",
+         intel: "fe67bd97251267a1e8c4967d59f486fb77b69af83d26123bd3054bcc51744b72"
 
   url "https://github.com/calltracking/ctm-cli/releases/download/v#{version}/ctm_#{version}_darwin_#{arch}.tar.gz"
   name "ctm"
